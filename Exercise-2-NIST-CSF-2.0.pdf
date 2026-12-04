@@ -1,0 +1,174 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 12591 >>
+stream
+0.075 0.180 0.310 rg 0.00 744.00 595.28 98.00 re f
+0.040 0.470 0.510 rg 34.00 744.00 5.00 98.00 re f
+BT 0.540 0.820 0.820 rg /F2 9.2 Tf 1 0 0 1 51.00 810.00 Tm (EXERCISE 2) Tj ET
+BT 1.000 1.000 1.000 rg /F2 18.0 Tf 1 0 0 1 51.00 788.00 Tm (NIST Cybersecurity Framework \(CSF\) 2.0) Tj ET
+BT 0.870 0.910 0.940 rg /F1 9.2 Tf 1 0 0 1 51.00 770.00 Tm (Relevant security standard and five-line operational control | Metal Forms) Tj ET
+BT 0.540 0.820 0.820 rg /F2 8.5 Tf 1 0 0 1 51.00 752.00 Tm (GROUP B) Tj ET
+BT 1.000 1.000 1.000 rg /F1 8.5 Tf 1 0 0 1 105.00 752.00 Tm (Participants: Pablo Ruano, Zakir Rehman, Hariharan Kumar, Vivek Kumar) Tj ET
+0.940 0.970 0.980 rg 34.00 682.00 527.00 49.00 re f
+0.040 0.470 0.510 rg 34.00 682.00 4.00 49.00 re f
+BT 0.040 0.470 0.510 rg /F2 8.2 Tf 1 0 0 1 47.00 716.00 Tm (ASSIGNMENT) Tj ET
+BT 0.100 0.310 0.490 rg /F2 7.6 Tf 1 0 0 1 47.00 701.00 Tm (01) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 66.00 701.00 Tm (Explain why NIST CSF 2.0 matters to this) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 66.00 691.50 Tm (company.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 7.6 Tf 1 0 0 1 222.00 701.00 Tm (02) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 241.00 701.00 Tm (Briefly compare it with ISO/IEC 27001.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 7.6 Tf 1 0 0 1 397.00 701.00 Tm (03) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.6 Tf 1 0 0 1 416.00 701.00 Tm (Define a five-line operational control) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.6 Tf 1 0 0 1 416.00 691.50 Tm (for patching and vulnerability management.) Tj ET
+0.880 0.900 0.920 RG 0.50 w 296.00 32.00 m 296.00 668.00 l S
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 663.00 Tm (2.1  What is NIST CSF 2.0?) Tj ET
+0.100 0.310 0.490 RG 0.90 w 34.00 659.00 m 287.00 659.00 l S
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 34.00 643.00 Tm (NIST CSF 2.0 was published on 26 February 2024. It) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 34.00 631.80 Tm (provides an outcome-based framework for managing) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 34.00 620.60 Tm (cybersecurity risk.) Tj ET
+0.940 0.970 0.980 rg 34.00 575.60 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 593.40 Tm (GOVERN) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 593.40 Tm (Define cybersecurity policies,) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 583.00 Tm (accountability, and risk ownership.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 575.60 m 287.00 575.60 l S
+1.000 1.000 1.000 rg 34.00 542.80 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 560.60 Tm (IDENTIFY) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 560.60 Tm (Inventory IT, OT, cloud systems, and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 550.20 Tm (suppliers.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 542.80 m 287.00 542.80 l S
+0.940 0.970 0.980 rg 34.00 510.00 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 527.80 Tm (PROTECT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 527.80 Tm (Apply MFA, access control, patching, and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 517.40 Tm (network segmentation.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 510.00 m 287.00 510.00 l S
+1.000 1.000 1.000 rg 34.00 477.20 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 495.00 Tm (DETECT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 495.00 Tm (Centralize logging, monitoring, and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 484.60 Tm (incident detection.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 477.20 m 287.00 477.20 l S
+0.940 0.970 0.980 rg 34.00 444.40 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 462.20 Tm (RESPOND) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 462.20 Tm (Prepare incident response and ransomware) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 451.80 Tm (containment.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 444.40 m 287.00 444.40 l S
+1.000 1.000 1.000 rg 34.00 411.60 253.00 32.80 re f
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 40.00 429.40 Tm (RECOVER) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 429.40 Tm (Restore production, ERP, and IT services) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 109.00 419.00 Tm (using tested backups.) Tj ET
+0.880 0.900 0.920 RG 0.40 w 34.00 411.60 m 287.00 411.60 l S
+BT 0.140 0.180 0.220 rg /F1 8.9 Tf 1 0 0 1 34.00 401.60 Tm (CSF 2.0 provides sector-agnostic outcomes that can be) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.9 Tf 1 0 0 1 34.00 390.60 Tm (applied across IT, OT, cloud, and IoT environments. This) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.9 Tf 1 0 0 1 34.00 379.60 Tm (makes it relevant to Metal Forms' hybrid manufacturing) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.9 Tf 1 0 0 1 34.00 368.60 Tm (environment.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 346.60 Tm (2.2  NIST CSF 2.0 vs. ISO/IEC 27001) Tj ET
+0.100 0.310 0.490 RG 0.90 w 34.00 342.60 m 287.00 342.60 l S
+0.945 0.965 0.975 rg 34.00 293.80 253.00 29.20 re f
+BT 0.100 0.310 0.490 rg /F2 9.3 Tf 1 0 0 1 40.00 310.00 Tm (Purpose:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 90.40 310.00 Tm (CSF: risk-management framework; ISO 27001:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 90.40 299.60 Tm (ISMS standard.) Tj ET
+0.820 0.870 0.900 RG 0.50 w 34.00 293.80 m 287.00 293.80 l S
+BT 0.100 0.310 0.490 rg /F2 9.3 Tf 1 0 0 1 40.00 280.80 Tm (Structure:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 98.60 280.80 Tm (CSF: six functions; ISO: clauses 4-10) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 98.60 270.40 Tm (and Annex A controls.) Tj ET
+0.820 0.870 0.900 RG 0.50 w 34.00 264.60 m 287.00 264.60 l S
+0.945 0.965 0.975 rg 34.00 235.40 253.00 29.20 re f
+BT 0.100 0.310 0.490 rg /F2 9.3 Tf 1 0 0 1 40.00 251.60 Tm (Approach:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 94.50 251.60 Tm (CSF: flexible, outcome-based; ISO: formal) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 94.50 241.20 Tm (management-system requirements.) Tj ET
+0.820 0.870 0.900 RG 0.50 w 34.00 235.40 m 287.00 235.40 l S
+BT 0.100 0.310 0.490 rg /F2 9.3 Tf 1 0 0 1 40.00 222.40 Tm (Certification:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 115.00 222.40 Tm (CSF: no formal certification; ISO:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 115.00 212.00 Tm (independent certification available.) Tj ET
+0.820 0.870 0.900 RG 0.50 w 34.00 206.20 m 287.00 206.20 l S
+0.945 0.965 0.975 rg 34.00 177.00 253.00 29.20 re f
+BT 0.100 0.310 0.490 rg /F2 9.3 Tf 1 0 0 1 40.00 193.20 Tm (Best use:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 94.50 193.20 Tm (CSF: prioritize improvements; ISO:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 94.50 182.80 Tm (establish and demonstrate an ISMS.) Tj ET
+0.820 0.870 0.900 RG 0.50 w 34.00 177.00 m 287.00 177.00 l S
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 153.60 Tm (RECOMMENDATION: Use NIST CSF 2.0 as the operational) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 142.70 Tm (cybersecurity roadmap and ISO/IEC 27001 as the management) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 131.80 Tm (and assurance foundation. NIST helps identify the) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 120.90 Tm (cybersecurity outcomes to achieve; ISO 27001 provides a) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 110.00 Tm (formal system for managing, reviewing, and continually) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 99.10 Tm (improving information security.) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 79.20 Tm (LIMITATION: NIST CSF does not prescribe a complete) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 68.30 Tm (implementation solution or provide an equivalent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 57.40 Tm (organizational certification. Metal Forms must define) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.8 Tf 1 0 0 1 34.00 46.50 Tm (measurable controls and maintain evidence itself.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 308.00 663.00 Tm (2.3  Five-line operational control) Tj ET
+0.100 0.310 0.490 RG 0.90 w 308.00 659.00 m 561.00 659.00 l S
+BT 0.040 0.470 0.510 rg /F2 9.1 Tf 1 0 0 1 308.00 643.00 Tm (PATCHING & VULNERABILITY MANAGEMENT  |  VM-01) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 628.00 Tm (Type: Preventative. Objective: Reduce the risk of) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 616.80 Tm (exploitation across hybrid IT/OT infrastructure.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.9 Tf 1 0 0 1 308.00 597.60 Tm (1  INVENTORY  |  IDENTIFY) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 585.60 Tm (Maintain a centralized inventory of all 12 physical) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 573.80 Tm (servers, 250 virtual machines, 2,500 notebooks, and OT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 562.00 Tm (assets.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.9 Tf 1 0 0 1 308.00 534.20 Tm (2  DISCOVER  |  IDENTIFY / PROTECT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 522.20 Tm (Perform monthly IT vulnerability scans and passive or) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 510.40 Tm (vendor-approved OT assessments to identify weaknesses) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 498.60 Tm (safely.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.9 Tf 1 0 0 1 308.00 470.80 Tm (3  PRIORITIZE  |  GOVERN / IDENTIFY) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 458.80 Tm (Classify vulnerabilities using severity, exploit) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 447.00 Tm (availability, asset criticality, and business impact.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.9 Tf 1 0 0 1 308.00 419.20 Tm (4  REMEDIATE  |  PROTECT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 407.20 Tm (Patch critical IT vulnerabilities within 14 days; deploy) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 395.40 Tm (OT patches only after vendor validation and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 383.60 Tm (production-window testing.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.9 Tf 1 0 0 1 308.00 355.80 Tm (5  VERIFY  |  PROTECT / IDENTIFY; GOVERN) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 343.80 Tm (Rescan, document exceptions, apply compensating) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 332.00 Tm (controls, and report overdue critical vulnerabilities) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 320.20 Tm (monthly to the CISO. Ongoing monitoring also supports) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 317.00 308.40 Tm (DETECT.) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 308.00 280.60 Tm (The 14-day target is a proposed company policy, not a) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 308.00 269.80 Tm (mandatory NIST deadline.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 308.00 247.00 Tm (Why this control is practical) Tj ET
+0.100 0.310 0.490 RG 0.90 w 308.00 243.00 m 561.00 243.00 l S
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 227.00 Tm (The company has one CISO and 90 IT employees. A) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 215.20 Tm (risk-based, partly automated vulnerability-management) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 203.40 Tm (process is more realistic than manually reviewing every) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 191.60 Tm (asset.) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 169.80 Tm (OT patching must be handled differently from normal IT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 158.00 Tm (patching: an untested patch could disrupt production) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.0 Tf 1 0 0 1 308.00 146.20 Tm (machinery.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 308.00 123.40 Tm (Sources) Tj ET
+0.100 0.310 0.490 RG 0.90 w 308.00 119.40 m 561.00 119.40 l S
+BT 0.140 0.180 0.220 rg /F1 8.6 Tf 1 0 0 1 308.00 103.40 Tm (NIST Cybersecurity Framework:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.6 Tf 1 0 0 1 308.00 92.60 Tm (https://www.nist.gov/cyberframework) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.6 Tf 1 0 0 1 308.00 78.80 Tm (NIST CSF 2.0 publication:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.6 Tf 1 0 0 1 308.00 68.00 Tm (https://doi.org/10.6028/NIST.CSWP.29) Tj ET
+0.075 0.180 0.310 rg 0.00 0.00 595.28 25.00 re f
+BT 0.880 0.930 0.950 rg /F2 7.3 Tf 1 0 0 1 34.00 9.00 Tm (METAL FORMS  |  GROUP B  |  EXERCISE 2) Tj ET
+BT 0.880 0.930 0.950 rg /F1 7.3 Tf 1 0 0 1 439.00 9.00 Tm (CSF 2.0  |  VM-01) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000263 00000 n 
+0000000333 00000 n 
+0000000408 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+13051
+%%EOF

@@ -15,11 +15,11 @@
 
 ## VM-01 — Patching and vulnerability management
 
-1. **Inventory:** Assign owners to IT and OT assets; maintain a centralized inventory.
-2. **Discover:** Scan IT weekly; assess OT passively or using vendor-approved methods; monitor known exploited vulnerabilities.
-3. **Prioritize:** Rank findings by exploitability, exposure, asset criticality, and production impact.
-4. **Remediate:** Patch critical IT findings within 14 days of discovery; test OT patches with vendors and deploy in approved production windows.
-5. **Verify:** Confirm fixes safely; document exceptions, compensating controls, and review dates; report overdue critical findings monthly to the CISO.
+1. **Inventory (IDENTIFY):** Assign owners to IT and OT assets; maintain a centralized inventory.
+2. **Discover (IDENTIFY / PROTECT):** Scan IT weekly; assess OT passively or using vendor-approved methods; monitor known exploited vulnerabilities.
+3. **Prioritize (GOVERN / IDENTIFY):** Rank findings by exploitability, exposure, asset criticality, and production impact.
+4. **Remediate (PROTECT):** Patch critical IT findings within 14 days of discovery; test OT patches with vendors and deploy in approved production windows.
+5. **Verify (PROTECT / IDENTIFY; GOVERN):** Confirm fixes safely; document exceptions, compensating controls, and review dates; report overdue critical findings monthly to the CISO. Ongoing monitoring also supports **DETECT**.
 
 **Policy note:** Frequencies and deadlines are proposed company targets, not NIST requirements.
 

@@ -43,11 +43,11 @@ CSF 2.0 provides sector-agnostic outcomes that can be applied across IT, OT, clo
 **Type:** Preventative  
 **Objective:** Reduce the risk of exploitation across hybrid IT/OT infrastructure.
 
-1. **Inventory:** Maintain a centralized inventory of all 12 physical servers, 250 virtual machines, 2,500 notebooks, and OT assets.
-2. **Discover:** Perform monthly IT vulnerability scans and passive or vendor-approved OT assessments.
-3. **Prioritize:** Classify vulnerabilities using severity, exploit availability, asset criticality, and business impact.
-4. **Remediate:** Patch critical IT vulnerabilities within 14 days; deploy OT patches only after vendor validation and production-window testing.
-5. **Verify:** Rescan, document exceptions, apply compensating controls, and report overdue critical vulnerabilities monthly to the CISO.
+1. **Inventory (IDENTIFY):** Maintain a centralized inventory of all 12 physical servers, 250 virtual machines, 2,500 notebooks, and OT assets.
+2. **Discover (IDENTIFY / PROTECT):** Perform monthly IT vulnerability scans and passive or vendor-approved OT assessments to identify weaknesses safely.
+3. **Prioritize (GOVERN / IDENTIFY):** Classify vulnerabilities using severity, exploit availability, asset criticality, and business impact.
+4. **Remediate (PROTECT):** Patch critical IT vulnerabilities within 14 days; deploy OT patches only after vendor validation and production-window testing.
+5. **Verify (PROTECT / IDENTIFY; GOVERN):** Rescan and document exceptions or compensating controls; report overdue critical vulnerabilities monthly to the CISO. Ongoing monitoring also supports **DETECT**.
 
 The 14-day target is a proposed company policy, not a mandatory NIST deadline.
 
