@@ -69,4 +69,3 @@ OT patching must be handled differently from normal IT patching: an untested pat
 
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
 - [NIST CSF 2.0 publication](https://doi.org/10.6028/NIST.CSWP.29)
-- [FHSTP CRRM Exercises 2026 handout](./FHSTP-CRRM-Exercises-2026.pdf)
