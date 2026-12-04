@@ -57,14 +57,6 @@ The company has one CISO and 90 IT employees. A risk-based, partly automated vul
 
 OT patching must be handled differently from normal IT patching: an untested patch could disrupt production machinery.
 
-## 5-minute presentation structure
-
-- **1 minute:** Introduce NIST CSF 2.0.
-- **1 minute:** Explain the six functions and their manufacturing relevance.
-- **1 minute:** Compare NIST CSF 2.0 with ISO/IEC 27001.
-- **1 minute:** Explain the five-line patching control.
-- **1 minute:** Present the recommendation and limitation.
-
 ## Sources
 
 - [NIST Cybersecurity Framework](https://www.nist.gov/cyberframework)
