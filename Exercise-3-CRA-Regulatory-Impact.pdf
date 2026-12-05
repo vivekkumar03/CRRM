@@ -1,0 +1,145 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 9448 >>
+stream
+0.075 0.180 0.310 rg 0.00 744.00 595.28 98.00 re f
+0.040 0.470 0.510 rg 34.00 744.00 5.00 98.00 re f
+BT 0.540 0.820 0.820 rg /F2 9.0 Tf 1 0 0 1 51.00 810.00 Tm (GROUP 2  |  GROUP B) Tj ET
+BT 1.000 1.000 1.000 rg /F2 17.5 Tf 1 0 0 1 51.00 788.00 Tm (Exercise 3 | EU Cyber Resilience Act) Tj ET
+BT 0.870 0.910 0.940 rg /F1 8.9 Tf 1 0 0 1 51.00 770.00 Tm (Evaluation of relevant legal requirements | Regulation \(EU\) 2024/2847) Tj ET
+BT 1.000 1.000 1.000 rg /F1 8.3 Tf 1 0 0 1 51.00 752.00 Tm (Participants: Pablo Ruano, Zakir Rehman, Hariharan Kumar, Vivek Kumar) Tj ET
+0.880 0.900 0.920 RG 0.50 w 296.00 128.00 m 296.00 724.00 l S
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 34.00 714.00 Tm (3.1  WHAT IS THE CRA?) Tj ET
+0.100 0.310 0.490 RG 0.80 w 34.00 710.10 m 287.00 710.10 l S
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 694.50 Tm (The CRA sets cybersecurity requirements throughout the) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 680.46 Tm (lifecycle of hardware and software products with) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 666.42 Tm (digital elements placed on the EU market: secure) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 652.38 Tm (design, vulnerability handling, updates during) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 638.34 Tm (support, technical documentation, conformity) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.7 Tf 1 0 0 1 34.00 624.30 Tm (assessment, and incident reporting.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 34.00 603.76 Tm (3.2  CRA APPLICABILITY TO METAL FORMS) Tj ET
+0.100 0.310 0.490 RG 0.80 w 34.00 599.86 m 287.00 599.86 l S
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 584.26 Tm (CONCLUSION: Yes. CRA covers production-control software) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 571.00 Tm (placed on the EU market. Metal Forms develops and sells it) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 557.74 Tm (and operates in Austria and Germany. The product must be) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 544.48 Tm (intended or reasonably foreseeable to connect, directly) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 531.22 Tm (or indirectly, to a device or network. If marketed under) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 517.96 Tm (Metal Forms' name or trademark, it is the manufacturer) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 504.70 Tm (under Article 13.) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 471.68 Tm (SCOPE BOUNDARY: Duties attach to the product, not) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 458.42 Tm (automatically to internal ERP, Active Directory, or OT.) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 445.16 Tm (Confirm SaaS/remote data-processing boundaries, product) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 431.90 Tm (classification, and sectoral exclusions before choosing) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 418.64 Tm (the conformity-assessment route. Its EUR 1bn revenue) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 34.00 405.38 Tm (and 3,600 employees do not exempt it.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 34.00 383.02 Tm (3.3  CORE OBLIGATIONS) Tj ET
+0.100 0.310 0.490 RG 0.80 w 34.00 379.12 m 287.00 379.12 l S
+0.940 0.970 0.980 rg 34.00 316.72 253.00 52.00 re f
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 41.00 349.22 Tm (1  Secure by design) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 334.92 Tm (Risk assessment, secure development/testing, and due) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 322.44 Tm (diligence for third-party components.) Tj ET
+1.000 1.000 1.000 rg 34.00 260.82 253.00 52.00 re f
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 41.00 293.32 Tm (2  Vulnerability management) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 279.02 Tm (Handling process, security updates, and support) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 266.54 Tm (throughout the defined support period.) Tj ET
+0.940 0.970 0.980 rg 34.00 204.92 253.00 52.00 re f
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 41.00 237.42 Tm (3  Incident reporting) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 223.12 Tm (Report actively exploited product vulnerabilities and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.2 Tf 1 0 0 1 41.00 210.64 Tm (severe product-security incidents.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 308.00 714.00 Tm (ARTICLE 14  |  REPORTING DEADLINES) Tj ET
+0.100 0.310 0.490 RG 0.80 w 308.00 710.10 m 561.00 710.10 l S
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 308.00 694.50 Tm (24 HOURS) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 680.20 Tm (Early warning after awareness of an actively exploited) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 667.20 Tm (vulnerability or qualifying severe incident.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 308.00 649.00 Tm (72 HOURS) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 634.70 Tm (Notify the relevant CSIRT and ENISA via the CRA Single) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 621.70 Tm (Reporting Platform.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.5 Tf 1 0 0 1 308.00 603.50 Tm (FINAL REPORT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 589.20 Tm (Vulnerability: within 14 days after a) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 576.20 Tm (corrective/mitigating measure is available. Severe) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 563.20 Tm (incident: within one month after the 72-hour) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 313.00 550.20 Tm (notification.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 8.4 Tf 1 0 0 1 308.00 532.00 Tm (Reporting obligations apply from 11 September 2026.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 308.00 509.90 Tm (PENALTIES & EXPOSURE) Tj ET
+0.100 0.310 0.490 RG 0.80 w 308.00 506.00 m 561.00 506.00 l S
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 490.40 Tm (For specified serious non-compliance, including breaches) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 477.27 Tm (of essential cybersecurity requirements and Articles) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 464.14 Tm (13/14, fines may reach EUR 15 million or 2.5% of) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 451.01 Tm (worldwide annual turnover, whichever is higher. At EUR 1) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 437.88 Tm (billion turnover, 2.5% is EUR 25 million. This is a) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 308.00 424.75 Tm (maximum, not an automatic fine.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 308.00 403.82 Tm (COMPLIANCE VERIFICATION) Tj ET
+0.100 0.310 0.490 RG 0.80 w 308.00 399.92 m 561.00 399.92 l S
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 308.00 384.32 Tm (-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 318.00 384.32 Tm (Risk assessments and technical documentation.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 308.00 367.68 Tm (-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 318.00 367.68 Tm (Vulnerability records and security-update evidence.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 308.00 351.04 Tm (-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 318.00 351.04 Tm (EU Declaration of Conformity and CE marking.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 308.00 334.40 Tm (-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 318.00 334.40 Tm (Applicable conformity-assessment procedures.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.4 Tf 1 0 0 1 308.00 317.76 Tm (-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 318.00 317.76 Tm (Market-surveillance checks and inspections.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 10.0 Tf 1 0 0 1 308.00 301.12 Tm (KEY DATES) Tj ET
+0.100 0.310 0.490 RG 0.80 w 308.00 297.22 m 561.00 297.22 l S
+BT 0.040 0.470 0.510 rg /F2 8.2 Tf 1 0 0 1 308.00 281.62 Tm (10 DEC 2024) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 389.00 281.62 Tm (CRA entered into force.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.2 Tf 1 0 0 1 308.00 264.72 Tm (11 SEP 2026) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 389.00 264.72 Tm (Article 14 reporting starts.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 8.2 Tf 1 0 0 1 308.00 247.82 Tm (11 DEC 2027) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.0 Tf 1 0 0 1 389.00 247.82 Tm (Main CRA obligations apply.) Tj ET
+0.940 0.970 0.980 rg 34.00 147.72 527.00 42.90 re f
+BT 0.100 0.310 0.490 rg /F2 8.4 Tf 1 0 0 1 42.00 175.02 Tm (RECOMMENDATION: Start a CRA programme for the production-control software: secure development, software-component) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.4 Tf 1 0 0 1 42.00 162.02 Tm (inventory, vulnerability management, security updates, and incident reporting.) Tj ET
+BT 0.040 0.470 0.510 rg /F2 7.6 Tf 1 0 0 1 34.00 137.32 Tm (SOURCES) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.2 Tf 1 0 0 1 34.00 124.32 Tm (CRA Regulation \(EU\) 2024/2847, Arts. 13, 14, 64: eur-lex.europa.eu/eli/reg/2024/2847/oj/eng) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.2 Tf 1 0 0 1 34.00 113.66 Tm (European Commission CRA summary/reporting guidance: digital-strategy.ec.europa.eu/en/policies/cra-summary | /cra-reporting) Tj ET
+0.075 0.180 0.310 rg 0.00 0.00 595.28 25.00 re f
+BT 0.880 0.930 0.950 rg /F2 7.4 Tf 1 0 0 1 34.00 9.00 Tm (FHSTP CRRM 2026  |  GROUP B) Tj ET
+BT 0.880 0.930 0.950 rg /F1 7.4 Tf 1 0 0 1 430.00 9.00 Tm (EXERCISE 3  |  CRA SUMMARY) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000263 00000 n 
+0000000333 00000 n 
+0000000408 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+9906
+%%EOF
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000263 00000 n 
+0000000333 00000 n 
+0000000408 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+10111
+%%EOF
