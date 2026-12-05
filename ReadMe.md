@@ -15,4 +15,3 @@
 
 **Business outcome:** A secure, resilient, and legally compliant manufacturing company.
 
-All drafts are based on the [FHSTP CRRM Exercises 2026 handout](./FHSTP-CRRM-Exercises-2026.pdf).

@@ -33,7 +33,7 @@ The table below is the proposed deliverable; the findings and rationale above an
 
 Vulnerability exploitation fits the large on-premises and remote-access environment. Credential compromise is serious because Active Directory controls access to critical systems. Third-party compromise is relevant because suppliers and external technicians interact with the company environment. Ransomware is treated as an outcome or payload that can turn these weaknesses into a production crisis, not as an initial-access vector.
 
-**Sources:** [Verizon 2026 DBIR full report](https://www.verizon.com/business/resources/reports/2026-dbir-data-breach-investigations-report.pdf), manufacturing industry analysis (p. 88); company profile and asset counts from the [FHSTP CRRM Exercises 2026 handout](./FHSTP-CRRM-Exercises-2026.pdf).
+**Sources:** [Verizon 2026 DBIR full report](https://www.verizon.com/business/resources/reports/2026-dbir-data-breach-investigations-report.pdf), manufacturing industry analysis (p. 88); company profile and asset counts supplied in the exercise brief.
 
 ## Presentation reminder
 
