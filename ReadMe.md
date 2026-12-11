@@ -10,6 +10,8 @@
 - [Exercise 5 — Focused Threat Catalogue](./Exercise-5-Threat-Catalogue.md) · [PDF](./Exercise-5-Threat-Catalogue.pdf)
 - [Exercise 6 — Tailored Security Controls](./Exercise-6-Tailored-Controls.md) · [PDF](./Exercise-6-Tailored-Controls.pdf)
 - [Exercise 7 — Threat / Control Cross-Table](./Exercise-7-Threat-Control-CrossTable.md) · [PDF](./Exercise-7-Threat-Control-CrossTable.pdf)
+- [Exercise 8 — Lean Risk Assessment & Treatment Process](./Exercise-8-Risk-Methodology.md) · [PDF](./Exercise-8-Risk-Methodology.pdf)
+- [Exercise 9 — Final Risk Register & Interview Brief](./Exercise-9-Risk-Register.md) · [PDF](./Exercise-9-Risk-Register.pdf)
 
 ## How the three exercises connect
 
