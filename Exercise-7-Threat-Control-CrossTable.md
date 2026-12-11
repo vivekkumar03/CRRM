@@ -7,14 +7,14 @@
 
 | Threat | C1 MFA | C2 Patch | C3 Segment | C4 Vendor PAM | C5 SIEM | C6 EDR | C7 Backup | C8 Privileged | C9 Training | C10 Ransomware |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Ransomware / disruption** | High | High | High | Medium | High | High | High | Medium | Medium | High |
-| **Vulnerability exploitation** | Medium | High | High | Low | Medium | High | Medium | Low | Low | Medium |
-| **Phishing / credential abuse** | High | None | Low | Medium | Medium | Medium | Low | High | High | Medium |
-| **Supplier / supply-chain compromise** | High | Medium | High | High | High | Medium | Low | Medium | Medium | Medium |
-| **OT unauthorised access** | High | Medium | High | High | High | Medium | Medium | High | Low | High |
-| **Insider misuse / sabotage** | High | Low | Medium | Medium | High | Medium | Low | High | Medium | Medium |
+| **Ransomware / disruption** | 🟥 **High** | 🟥 **High** | 🟥 **High** | 🟧 **Medium** | 🟥 **High** | 🟥 **High** | 🟥 **High** | 🟧 **Medium** | 🟧 **Medium** | 🟥 **High** |
+| **Vulnerability exploitation** | 🟧 **Medium** | 🟥 **High** | 🟥 **High** | 🟨 **Low** | 🟧 **Medium** | 🟥 **High** | 🟧 **Medium** | 🟨 **Low** | 🟨 **Low** | 🟧 **Medium** |
+| **Phishing / credential abuse** | 🟥 **High** | ⬜ **None** | 🟨 **Low** | 🟧 **Medium** | 🟧 **Medium** | 🟧 **Medium** | 🟨 **Low** | 🟥 **High** | 🟥 **High** | 🟧 **Medium** |
+| **Supplier / supply-chain compromise** | 🟥 **High** | 🟧 **Medium** | 🟥 **High** | 🟥 **High** | 🟥 **High** | 🟧 **Medium** | 🟨 **Low** | 🟧 **Medium** | 🟧 **Medium** | 🟧 **Medium** |
+| **OT unauthorised access** | 🟥 **High** | 🟧 **Medium** | 🟥 **High** | 🟥 **High** | 🟥 **High** | 🟧 **Medium** | 🟧 **Medium** | 🟥 **High** | 🟨 **Low** | 🟥 **High** |
+| **Insider misuse / sabotage** | 🟥 **High** | 🟨 **Low** | 🟧 **Medium** | 🟧 **Medium** | 🟥 **High** | 🟧 **Medium** | 🟨 **Low** | 🟥 **High** | 🟧 **Medium** | 🟧 **Medium** |
 
-**Rating:** **High** = direct and substantial risk reduction; **Medium** = meaningful supporting or detection coverage; **Low** = limited or indirect coverage; **None** = not expected to address the threat.
+**Colour key:** 🟥 **High** = direct and substantial risk reduction; 🟧 **Medium** = meaningful supporting or detection coverage; 🟨 **Low** = limited or indirect coverage; ⬜ **None** = not expected to address the threat.
 
 ## 7.2 Coverage gaps
 
