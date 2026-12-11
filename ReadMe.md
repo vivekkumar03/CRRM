@@ -6,6 +6,10 @@
 - [Exercise 1 — Threat Brief](./Exercise-1-Threat-Brief.md) · [PDF](./Exercise-1-Threat-Brief.pdf)
 - [Exercise 2 — NIST CSF 2.0](./Exercise-2-NIST-CSF-2.0.md) · [PDF](./Exercise-2-NIST-CSF-2.0.pdf) · [Scorecard](./Exercise-2-NIST-CSF-2.0-Scorecard.md)
 - [Exercise 3 — CRA Regulatory Impact Summary](./Exercise-3-CRA-Regulatory-Impact.md) · [PDF](./Exercise-3-CRA-Regulatory-Impact.pdf)
+- [Exercise 4 — BIA Process & Interview Sheet](./Exercise-4-BIA-Interview.md) · [PDF](./Exercise-4-BIA-Interview.pdf)
+- [Exercise 5 — Focused Threat Catalogue](./Exercise-5-Threat-Catalogue.md) · [PDF](./Exercise-5-Threat-Catalogue.pdf)
+- [Exercise 6 — Tailored Security Controls](./Exercise-6-Tailored-Controls.md) · [PDF](./Exercise-6-Tailored-Controls.pdf)
+- [Exercise 7 — Threat / Control Cross-Table](./Exercise-7-Threat-Control-CrossTable.md) · [PDF](./Exercise-7-Threat-Control-CrossTable.pdf)
 
 ## How the three exercises connect
 

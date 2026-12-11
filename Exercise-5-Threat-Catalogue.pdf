@@ -1,0 +1,131 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 7758 >>
+stream
+0.075 0.180 0.310 rg 0.00 743.89 595.28 98.00 re f
+0.040 0.470 0.510 rg 0.00 743.89 5.00 98.00 re f
+BT 0.540 0.820 0.820 rg /F2 9.0 Tf 1 0 0 1 51.00 810.89 Tm (GROUP 2  |  GROUP B) Tj ET
+BT 1.000 1.000 1.000 rg /F2 17.5 Tf 1 0 0 1 51.00 788.89 Tm (Exercise 5 | Focused Threat Catalogue) Tj ET
+BT 0.870 0.910 0.940 rg /F1 8.3 Tf 1 0 0 1 51.00 769.89 Tm (Six profiled threats for Metal Forms) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 706.00 Tm (5.1  SIX-THREAT CATALOGUE) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 702.00 m 561.00 702.00 l S
+0.075 0.180 0.310 rg 34.00 659.00 527.00 27.00 re f
+BT 1.000 1.000 1.000 rg /F2 6.9 Tf 1 0 0 1 39.00 668.00 Tm (Threat) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.9 Tf 1 0 0 1 134.00 668.00 Tm (Attacker / attack vector) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.9 Tf 1 0 0 1 246.00 668.00 Tm (Specific company vulnerability) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.9 Tf 1 0 0 1 401.00 668.00 Tm (Business / operational impact) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 659.00 m 561.00 659.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 659.00 m 129.00 686.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 659.00 m 241.00 686.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 659.00 m 396.00 686.00 l S
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 641.00 Tm (1. Ransomware) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 641.00 Tm (Criminal: phishing, exploited) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 632.00 Tm (flaw or supplier account;) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 623.00 Tm (encryption/extortion) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 641.00 Tm (Incomplete MFA, inconsistent backup design) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 632.00 Tm (and broad hybrid estate) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 641.00 Tm (Plant stop, missed deliveries, ERP outage and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 632.00 Tm (recovery cost) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 614.00 m 561.00 614.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 614.00 m 129.00 659.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 614.00 m 241.00 659.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 614.00 m 396.00 659.00 l S
+0.940 0.970 0.980 rg 34.00 569.00 527.00 45.00 re f
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 596.00 Tm (2. Vulnerability) Tj ET
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 587.00 Tm (exploitation) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 596.00 Tm (Criminal/espionage: VPN or) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 587.00 Tm (internet exploit; unpatched) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 578.00 Tm (Windows/Linux) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 596.00 Tm (250 VMs, 12 physical servers, VPN and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 587.00 Tm (delayed IT/OT patch windows) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 596.00 Tm (Initial access, lateral movement or) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 587.00 Tm (production compromise) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 569.00 m 561.00 569.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 569.00 m 129.00 614.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 569.00 m 241.00 614.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 569.00 m 396.00 614.00 l S
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 551.00 Tm (3. Phishing / credential) Tj ET
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 542.00 Tm (abuse) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 551.00 Tm (Criminal or insider-assisted:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 542.00 Tm (deceptive email or stolen) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 533.00 Tm (credentials) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 551.00 Tm (Incomplete MFA across AD, VPN and M365;) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 542.00 Tm (2,500 notebooks) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 551.00 Tm (Account takeover, privilege escalation, fraud) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 542.00 Tm (and data theft) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 524.00 m 561.00 524.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 524.00 m 129.00 569.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 524.00 m 241.00 569.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 524.00 m 396.00 569.00 l S
+0.940 0.970 0.980 rg 34.00 479.00 527.00 45.00 re f
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 506.00 Tm (4. Supplier compromise) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 506.00 Tm (Malicious/compromised supplier:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 497.00 Tm (stolen account, update or on-) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 488.00 Tm (site access) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 506.00 Tm (40 suppliers and about 90 support staff) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 497.00 Tm (with frequent access) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 506.00 Tm (IT/OT intrusion, manipulated update or plant) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 497.00 Tm (disruption) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 479.00 m 561.00 479.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 479.00 m 129.00 524.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 479.00 m 241.00 524.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 479.00 m 396.00 524.00 l S
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 461.00 Tm (5. OT unauthorised access) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 461.00 Tm (Intruder or contractor: weak) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 452.00 Tm (segmentation or engineering) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 443.00 Tm (account) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 461.00 Tm (VPN and support-personnel trust paths) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 452.00 Tm (connected to OT) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 461.00 Tm (Unsafe or halted machinery, lost output and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 452.00 Tm (quality damage) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 434.00 m 561.00 434.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 434.00 m 129.00 479.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 434.00 m 241.00 479.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 434.00 m 396.00 479.00 l S
+0.940 0.970 0.980 rg 34.00 389.00 527.00 45.00 re f
+BT 0.140 0.180 0.220 rg /F2 6.9 Tf 1 0 0 1 39.00 416.00 Tm (6. Insider misuse) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 416.00 Tm (Employee or privileged account:) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 407.00 Tm (excessive rights or) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 134.00 398.00 Tm (unauthorised change) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 416.00 Tm (Central AD, broad privilege and limited) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 246.00 407.00 Tm (SIEM visibility) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 416.00 Tm (ERP/OT manipulation, fraud or ransomware) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.9 Tf 1 0 0 1 401.00 407.00 Tm (enablement) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 389.00 m 561.00 389.00 l S
+0.820 0.860 0.890 RG 0.35 w 129.00 389.00 m 129.00 434.00 l S
+0.820 0.860 0.890 RG 0.35 w 241.00 389.00 m 241.00 434.00 l S
+0.820 0.860 0.890 RG 0.35 w 396.00 389.00 m 396.00 434.00 l S
+0.075 0.180 0.310 rg 0.00 0.00 595.28 25.00 re f
+BT 0.880 0.930 0.950 rg /F2 7.4 Tf 1 0 0 1 34.00 9.00 Tm (FHSTP CRRM 2026  |  GROUP B) Tj ET
+BT 0.880 0.930 0.950 rg /F1 7.4 Tf 1 0 0 1 501.64 9.00 Tm (EXERCISE 5  |  THREAT CATALOGUE) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+8211
+%%EOF

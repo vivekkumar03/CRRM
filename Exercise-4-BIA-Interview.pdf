@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5552 >>
+stream
+0.075 0.180 0.310 rg 0.00 743.89 595.28 98.00 re f
+0.040 0.470 0.510 rg 0.00 743.89 5.00 98.00 re f
+BT 0.540 0.820 0.820 rg /F2 9.0 Tf 1 0 0 1 51.00 810.89 Tm (GROUP 2  |  GROUP B) Tj ET
+BT 1.000 1.000 1.000 rg /F2 17.5 Tf 1 0 0 1 51.00 788.89 Tm (Exercise 4 | BIA & Live Interview) Tj ET
+BT 0.870 0.910 0.940 rg /F1 8.3 Tf 1 0 0 1 51.00 769.89 Tm (BIA process and CISO / Plant Manager interview sheet) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 706.00 Tm (4.1  PROTECTION NEEDS) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 702.00 m 561.00 702.00 l S
+BT 0.140 0.180 0.220 rg /F1 8.5 Tf 1 0 0 1 34.00 680.00 Tm (C/I/A = confidentiality, integrity and availability  |  MTPD = maximum tolerable disruption  |  RTO = usable-service restoration target) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 651.00 Tm (4.2  BIA MATRIX) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 647.00 m 561.00 647.00 l S
+0.075 0.180 0.310 rg 34.00 609.00 527.00 25.00 re f
+BT 1.000 1.000 1.000 rg /F2 7.4 Tf 1 0 0 1 39.00 617.00 Tm (Service) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.4 Tf 1 0 0 1 164.00 617.00 Tm (C / I / A) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.4 Tf 1 0 0 1 236.00 617.00 Tm (MTPD) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.4 Tf 1 0 0 1 291.00 617.00 Tm (RTO) Tj ET
+BT 1.000 1.000 1.000 rg /F2 7.4 Tf 1 0 0 1 346.00 617.00 Tm (Criticality / justification) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 609.00 m 561.00 609.00 l S
+0.820 0.860 0.890 RG 0.35 w 159.00 609.00 m 159.00 634.00 l S
+0.820 0.860 0.890 RG 0.35 w 231.00 609.00 m 231.00 634.00 l S
+0.820 0.860 0.890 RG 0.35 w 286.00 609.00 m 286.00 634.00 l S
+0.820 0.860 0.890 RG 0.35 w 341.00 609.00 m 341.00 634.00 l S
+BT 0.140 0.180 0.220 rg /F2 7.4 Tf 1 0 0 1 39.00 592.00 Tm (ERP ? Finance, HR, Logistics) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 164.00 592.00 Tm (H / H / H) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 236.00 592.00 Tm (24 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 291.00 592.00 Tm (8 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 346.00 592.00 Tm (Critical: stops orders, payroll, stock and deliveries.) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 584.00 m 561.00 584.00 l S
+0.820 0.860 0.890 RG 0.35 w 159.00 584.00 m 159.00 609.00 l S
+0.820 0.860 0.890 RG 0.35 w 231.00 584.00 m 231.00 609.00 l S
+0.820 0.860 0.890 RG 0.35 w 286.00 584.00 m 286.00 609.00 l S
+0.820 0.860 0.890 RG 0.35 w 341.00 584.00 m 341.00 609.00 l S
+0.940 0.970 0.980 rg 34.00 550.00 527.00 34.00 re f
+BT 0.140 0.180 0.220 rg /F2 7.4 Tf 1 0 0 1 39.00 567.00 Tm (IT Core ? AD & Exchange) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 164.00 567.00 Tm (H / H / H) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 236.00 567.00 Tm (12 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 291.00 567.00 Tm (4 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 346.00 567.00 Tm (Critical: authentication and email underpin IT, VPN and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 346.00 558.00 Tm (applications.) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 550.00 m 561.00 550.00 l S
+0.820 0.860 0.890 RG 0.35 w 159.00 550.00 m 159.00 584.00 l S
+0.820 0.860 0.890 RG 0.35 w 231.00 550.00 m 231.00 584.00 l S
+0.820 0.860 0.890 RG 0.35 w 286.00 550.00 m 286.00 584.00 l S
+0.820 0.860 0.890 RG 0.35 w 341.00 550.00 m 341.00 584.00 l S
+BT 0.140 0.180 0.220 rg /F2 7.4 Tf 1 0 0 1 39.00 533.00 Tm (OT Production Networks) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 164.00 533.00 Tm (M / H / H) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 236.00 533.00 Tm (8 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 291.00 533.00 Tm (4 h) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 346.00 533.00 Tm (Critical: a plant stop risks delivery commitments and) Tj ET
+BT 0.140 0.180 0.220 rg /F1 7.4 Tf 1 0 0 1 346.00 524.00 Tm (production safety.) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 516.00 m 561.00 516.00 l S
+0.820 0.860 0.890 RG 0.35 w 159.00 516.00 m 159.00 550.00 l S
+0.820 0.860 0.890 RG 0.35 w 231.00 516.00 m 231.00 550.00 l S
+0.820 0.860 0.890 RG 0.35 w 286.00 516.00 m 286.00 550.00 l S
+0.820 0.860 0.890 RG 0.35 w 341.00 516.00 m 341.00 550.00 l S
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 494.00 Tm (4.3  TOP FIVE LIVE-INTERVIEW QUESTIONS) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 490.00 m 561.00 490.00 l S
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 34.00 467.00 Tm (1. When would ERP, AD/Exchange or production disruption cause irreversible harm?) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 34.00 442.00 Tm (2. Which identities, suppliers, applications and OT segments depend on each service?) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 34.00 417.00 Tm (3. Can ERP and OT recover independently, and what manual workarounds remain?) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 34.00 392.00 Tm (4. What is the latest tolerable data-loss point for ERP and production data?) Tj ET
+BT 0.140 0.180 0.220 rg /F1 9.2 Tf 1 0 0 1 34.00 367.00 Tm (5. What minimum production service is required at the MTPD limit?) Tj ET
+0.940 0.970 0.980 rg 34.00 277.00 527.00 55.00 re f
+BT 0.100 0.310 0.490 rg /F2 9.5 Tf 1 0 0 1 44.00 315.00 Tm (LIVE ROLEPLAY RECORD) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 44.00 298.00 Tm (Confirm MTPD, RTO, dependencies, data-loss tolerance and minimum usable production service.) Tj ET
+0.075 0.180 0.310 rg 0.00 0.00 595.28 25.00 re f
+BT 0.880 0.930 0.950 rg /F2 7.4 Tf 1 0 0 1 34.00 9.00 Tm (FHSTP CRRM 2026  |  GROUP B) Tj ET
+BT 0.880 0.930 0.950 rg /F1 7.4 Tf 1 0 0 1 503.56 9.00 Tm (EXERCISE 4  |  BIA / INTERVIEW) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6005
+%%EOF

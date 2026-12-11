@@ -1,0 +1,148 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 8946 >>
+stream
+0.075 0.180 0.310 rg 0.00 743.89 595.28 98.00 re f
+0.040 0.470 0.510 rg 0.00 743.89 5.00 98.00 re f
+BT 0.540 0.820 0.820 rg /F2 9.0 Tf 1 0 0 1 51.00 810.89 Tm (GROUP 2  |  GROUP B) Tj ET
+BT 1.000 1.000 1.000 rg /F2 17.5 Tf 1 0 0 1 51.00 788.89 Tm (Exercise 6 | Tailored Security Controls) Tj ET
+BT 0.870 0.910 0.940 rg /F1 8.3 Tf 1 0 0 1 51.00 769.89 Tm (Ten precise controls and two cost-benefit decisions) Tj ET
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 706.00 Tm (6.1  TEN MEASURABLE CONTROLS) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 702.00 m 561.00 702.00 l S
+0.075 0.180 0.310 rg 34.00 663.60 527.00 22.40 re f
+BT 1.000 1.000 1.000 rg /F2 6.8 Tf 1 0 0 1 39.00 670.60 Tm (ID) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.8 Tf 1 0 0 1 67.00 670.60 Tm (Control / measurable target) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.8 Tf 1 0 0 1 319.00 670.60 Tm (Type) Tj ET
+BT 1.000 1.000 1.000 rg /F2 6.8 Tf 1 0 0 1 394.00 670.60 Tm (Why it fits 1 CISO / 90 IT staff) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 663.60 m 561.00 663.60 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 663.60 m 62.00 686.00 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 663.60 m 314.00 686.00 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 663.60 m 389.00 686.00 l S
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 648.20 Tm (C1) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 648.20 Tm (MFA: 100% privileged; ?95% all users within 60 days) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 648.20 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 648.20 Tm (Central policy reduces manual review) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 641.20 m 561.00 641.20 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 641.20 m 62.00 663.60 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 641.20 m 314.00 663.60 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 641.20 m 389.00 663.60 l S
+0.940 0.970 0.980 rg 34.00 618.80 527.00 22.40 re f
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 625.80 Tm (C2) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 625.80 Tm (Patch critical flaws within 14 days; approved OT test windows) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 625.80 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 625.80 Tm (Risk-ranked queues focus limited resources) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 618.80 m 561.00 618.80 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 618.80 m 62.00 641.20 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 618.80 m 314.00 641.20 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 618.80 m 389.00 641.20 l S
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 603.40 Tm (C3) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 603.40 Tm (Deny-by-default IT/OT/ERP/supplier segmentation; quarterly review) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 603.40 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 603.40 Tm (One architecture standard limits lateral) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 595.00 Tm (movement) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 588.00 m 561.00 588.00 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 588.00 m 62.00 618.80 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 588.00 m 314.00 618.80 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 588.00 m 389.00 618.80 l S
+0.940 0.970 0.980 rg 34.00 565.60 527.00 22.40 re f
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 572.60 Tm (C4) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 572.60 Tm (Named, MFA and time-limited vendor accounts for 90 support staff) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 572.60 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 572.60 Tm (PAM automates approval, expiry and logging) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 565.60 m 561.00 565.60 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 565.60 m 62.00 588.00 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 565.60 m 314.00 588.00 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 565.60 m 389.00 588.00 l S
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 550.20 Tm (C5) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 550.20 Tm (Central SIEM for AD, Exchange, VPN, ERP and OT gateways; 15-min alert) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 550.20 Tm (Detect) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 550.20 Tm (Central triage scales across IT staff) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 543.20 m 561.00 543.20 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 543.20 m 62.00 565.60 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 543.20 m 314.00 565.60 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 543.20 m 389.00 565.60 l S
+0.940 0.970 0.980 rg 34.00 520.80 527.00 22.40 re f
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 527.80 Tm (C6) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 527.80 Tm (EDR on ?95% endpoints and servers; auto-isolate confirmed risk) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 527.80 Tm (Detect/Correct) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 527.80 Tm (Automation reduces analyst workload) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 520.80 m 561.00 520.80 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 520.80 m 62.00 543.20 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 520.80 m 314.00 543.20 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 520.80 m 389.00 543.20 l S
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 505.40 Tm (C7) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 505.40 Tm (Quarterly immutable/isolated ERP & AD restore test; 8 h / 4 h RTO) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 505.40 Tm (Correct) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 505.40 Tm (Protect critical services with limited effort) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 498.40 m 561.00 498.40 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 498.40 m 62.00 520.80 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 498.40 m 314.00 520.80 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 498.40 m 389.00 520.80 l S
+0.940 0.970 0.980 rg 34.00 467.60 527.00 30.80 re f
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 483.00 Tm (C8) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 483.00 Tm (Quarterly privileged review; remove inactive/conflict accounts in 5) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 474.60 Tm (days) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 483.00 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 483.00 Tm (Small scheduled reviews control privilege growth) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 467.60 m 561.00 467.60 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 467.60 m 62.00 498.40 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 467.60 m 314.00 498.40 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 467.60 m 389.00 498.40 l S
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 452.20 Tm (C9) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 452.20 Tm (Quarterly phishing training/simulation; ?95% pass/report in 30 days) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 452.20 Tm (Prevent) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 452.20 Tm (Low-cost training complements technical controls) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 445.20 m 561.00 445.20 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 445.20 m 62.00 467.60 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 445.20 m 314.00 467.60 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 445.20 m 389.00 467.60 l S
+0.940 0.970 0.980 rg 34.00 422.80 527.00 22.40 re f
+BT 0.140 0.180 0.220 rg /F2 6.8 Tf 1 0 0 1 39.00 429.80 Tm (C10) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 67.00 429.80 Tm (Test OT/IT ransomware playbook twice yearly; 30-min executive notice) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 319.00 429.80 Tm (Detect/Correct) Tj ET
+BT 0.140 0.180 0.220 rg /F1 6.8 Tf 1 0 0 1 394.00 429.80 Tm (Reusable runbooks improve response speed) Tj ET
+0.820 0.860 0.890 RG 0.35 w 34.00 422.80 m 561.00 422.80 l S
+0.820 0.860 0.890 RG 0.35 w 62.00 422.80 m 62.00 445.20 l S
+0.820 0.860 0.890 RG 0.35 w 314.00 422.80 m 314.00 445.20 l S
+0.820 0.860 0.890 RG 0.35 w 389.00 422.80 m 389.00 445.20 l S
+BT 0.100 0.310 0.490 rg /F2 11.0 Tf 1 0 0 1 34.00 405.80 Tm (6.2  DEFERRED / REJECTED CONTROLS) Tj ET
+0.100 0.310 0.490 RG 0.50 w 34.00 401.80 m 561.00 401.80 l S
+0.940 0.970 0.980 rg 34.00 292.80 527.00 95.00 re f
+BT 0.100 0.310 0.490 rg /F2 9.2 Tf 1 0 0 1 44.00 369.80 Tm (DEFERRED ? 24×7 in-house SOC) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 44.00 353.80 Tm (Use outsourced MDR/SIEM coverage first. A one-CISO team cannot sustainably staff a full SOC.) Tj ET
+BT 0.100 0.310 0.490 rg /F2 9.2 Tf 1 0 0 1 44.00 330.80 Tm (REJECTED ? Complete OT hardware redesign) Tj ET
+BT 0.140 0.180 0.220 rg /F1 8.3 Tf 1 0 0 1 44.00 314.80 Tm (Cost and production disruption exceed near-term benefit. Segment and protect existing OT first.) Tj ET
+0.075 0.180 0.310 rg 0.00 0.00 595.28 25.00 re f
+BT 0.880 0.930 0.950 rg /F2 7.4 Tf 1 0 0 1 34.00 9.00 Tm (FHSTP CRRM 2026  |  GROUP B) Tj ET
+BT 0.880 0.930 0.950 rg /F1 7.4 Tf 1 0 0 1 499.71 9.00 Tm (EXERCISE 6  |  TAILORED CONTROLS) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+9399
+%%EOF
